@@ -472,6 +472,17 @@ const AdminNavItems = ({ toggleMobileNav }: Props) => {
 						<p className="mt-2 text-xs text-center truncate text-gray-10">
 							LEADR {new Date().getFullYear()}.
 						</p>
+						<p className="mt-1 text-xs text-center truncate text-gray-10">
+							Built on Cap.{" "}
+							<a
+								href="https://github.com/Leadr-co/leadr-screen-recorder"
+								target="_blank"
+								rel="noopener noreferrer"
+								className="underline hover:text-gray-12"
+							>
+								Source code
+							</a>
+						</p>
 					</div>
 				</nav>
 			</div>
